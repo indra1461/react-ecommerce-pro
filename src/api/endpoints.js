@@ -4,4 +4,4 @@ const ENDPOINTS = {
   LOGIN: "/auth/login",
 };
 
-export const PRODUCTS_ENDPOINTS;
+export default ENDPOINTS;

@@ -1,6 +1,9 @@
 import axiosClient from "../api/axiosClient";
-import ENDPOINT from "../api/endpoints";
+import ENDPOINTS from "../api/endpoints";
 
-export default getProducts = () => {
-  return axiosClient.get(ENDPOINT.PRODUCTS);
+const getProducts = async () => {
+  const response = await axiosClient.get(ENDPOINTS.PRODUCTS);
+  return response.data;
 };
+
+export default getProducts;
